@@ -7,6 +7,7 @@ A sleek, minimal, and fully responsive e-commerce landing page template for a pr
 ---
 
 ## 📸 Preview
+<img width="1861" height="926" alt="image" src="https://github.com/user-attachments/assets/bc4ef471-6414-4737-818d-5b552f23bf32" />
 
 *Clean grid layout featuring smooth hover animations and responsive alignment.*
 
