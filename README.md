@@ -32,4 +32,4 @@ A sleek, minimal, and fully responsive e-commerce landing page template for a pr
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
+   git clone [https://github.com/krishnadaskj/HTML-CSS_mini.git](https://github.com/krishnadaskj/HTML-CSS_mini.git)
