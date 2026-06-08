@@ -8,7 +8,6 @@ A sleek, minimal, and fully responsive e-commerce landing page template for a pr
 
 ## 📸 Preview
 
-![Desktop Preview](https://via.placeholder.com/800x450.png?text=Add+a+screenshot+of+your+website+here)
 *Clean grid layout featuring smooth hover animations and responsive alignment.*
 
 ---
