@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Shoe Store</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        header{
+            background-color: #222222;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo{
+            font-size: 24px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+        .logo span{
+            color: red;
+        }
+
+        nav ul{
+            list-style-type: none;
+            display: flex;
+        }
+
+        nav ul li{
+            margin: 20px;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color: white;
+            font-size:16px;
+        }
+
+        nav ul li a:hover{
+            color: red;
+        }
+
+        .hero{
+            text-align: center;
+        }
+
+        .hero h1{
+            font-size: 38px;
+            margin-bottom: 10px;
+            color: #222222;
+        }
+
+        .hero p{
+            font-size: 18px;
+            color: #666666;
+            margin-bottom: 25px;
+        }
+
+        .btn{
+            background-color: tomato;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-size: 16px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .btn:hover{
+            background-color: orangered;
+        }
+
+        .product-section{
+            max-width: 1100px;
+            text-align: center;
+            margin: 40px auto;
+        }
+        .product-section h2{
+            font-size: 28px;
+            color: #222222;
+        }
+
+        .product-grid{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .product-card{
+            background-color:white;
+            border: 1px solid#e0e0e0;
+            border-radius: 8px;
+            width: 250px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 400px;
+        }
+        .product-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+        .product-card h2 {
+            font-size: 18px;
+            color: #222222;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .product-card .price {
+            font-size: 20px;
+            color: #ff4d4d;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .product-card .btn {
+            display: block;
+            width: 100%;
+            padding: 10px 0;
+            font-size: 14px;
+        }
+         footer {
+            background-color: #222222;
+            color: #aaaaaa;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="#"class="logo">Step<span>Right</span></a>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Men</a></li>
+                <li><a href="#">Women</a></li>
+                <li><a href="#">Deal</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>Your Next Step Starts Here</h1>
+        <p>Premium sneakers designed for peak comfort, style, and utility.</p>
+        <a href="#" class="btn">Browse Shop</a>
+    </section>
+
+    <section id="store" class="product-section">
+        <h2>Our Best Seller</h2>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/057/174/450/small/isolated-red-running-sneakers-mockup-showcasing-lightweight-design-perfect-for-athletes-and-casual-runners-red-running-sneakers-mockup-file-of-isolated-object-with-shadow-on-transparent-background-free-png.png" >
+                <h2>Red Air Velocity</h2>
+                <p class="price">$89</p>
+                <button class="btn">Add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://t3.ftcdn.net/jpg/04/36/65/92/360_F_436659277_vp2706cMybOmUSoGNbRDGeGWttlVOqL9.jpg" >
+                <h2>Vapor Slate Trainer</h2>
+                <p class="price">$155</p>
+                <button class="btn">Add to cart</button>
+            </div>
+            <div class="product-card">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/046/323/598/small/pair-of-colorful-sports-shoes-for-active-lifestyle-png.png" >
+                <h2>Urban sneaker</h2>
+                <p class="price">$110</p>
+                <button class="btn">Add to cart</button>
+            </div>
+                <div class="product-card">
+                <img src="https://img.magnific.com/free-photo/fashion-shoes-sneakers_1203-7529.jpg?semt=ais_hybrid&w=740&q=80" >
+                <h2>Joggers</h2>
+                <p class="price">$70</p>
+                <button class="btn">Add to cart</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 StepRight Kicks. Built using pure HTML & CSS.</p>
+    </footer>
+</body>
+</html>
